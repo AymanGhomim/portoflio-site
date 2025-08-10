@@ -1,0 +1,536 @@
+/* 
+/* Start Global Rules */
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "Work Sans", sans-serif;
+}
+/* Small */
+@media (min-width: 768px) {
+    .container {
+        width: 750px;
+    }
+}
+
+/* Medium */
+@media (min-width: 992px) {
+    .container {
+        width: 970px;
+    }
+}
+
+/* Large */
+@media (min-width: 1200px) {
+    .container {
+        width: 1170px;
+    }
+}
+/* End Global Rules */
+/* start navbar */
+header{
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px;
+}
+a{
+    text-decoration: none;
+}
+.logo{
+    color:#512020;
+    font-size: 1.8em;
+    font-weight: 700;
+    font-family: cursive;
+    text-transform: uppercase;
+
+}
+nav {
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    color: #290404;
+    font-weight: bold;
+}
+nav a:hover{
+    color:#650505 ;
+}
+/* end navbar */
+.main{
+    background:url(../imgs/josep-pines-0QpAbH2i-Cs-unsplash.jpg) no-repeat ;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    width: 100%;
+    min-height: 100vh;
+    padding:100px 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+.main h2{
+    color: white;
+    font-size: 20px;
+}
+.main h2 span{
+    display: inline-block;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    color: #290404;
+    font-size: 50px;
+    font-family: cursive;
+}
+.main h5{
+     color: white;
+     letter-spacing: 1px;
+     font-size: 20px;
+     font-weight: 700px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.main .main-btn {
+    background-color: #290404;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-bottom: 40px;
+    transition: color 0.3s;
+}
+
+.main .main-btn:hover {
+    background-color: #650505;
+        transform: scale(1.05);
+}
+.main .social-icon a {
+    color: #290404;
+    margin-right: 20px;
+    font-size: 1.5em;
+    transition: color 0.3s;
+}
+
+.main .social-icon a:hover {
+    color: #062701;
+}
+/* end header */
+/* start Services */
+.cards{
+    margin-top: 100px;
+text-align: center;
+margin-bottom: 100px;
+}
+.title{
+    color: #650505;
+    font-weight: 800;
+    font-size: 30px;
+    font-family: cursive;
+    margin-bottom: 120px;
+    text-align: center;
+}
+.content{
+    margin-right: 300px;
+    margin-left: 300px;
+    display: grid;
+    gap: 80px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.content h2 {
+    color: #512020;
+    margin-bottom: 20px;
+}
+.content div{
+    padding-top: 30px;
+    height:auto;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.content div:hover{
+    transform: scale(1.2);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+/* end Services */
+/* start skills */
+.Skills{
+    margin: 100px 200px;
+    text-align: center;
+}
+.projects{
+    padding-top: 50px;
+    background-color: #EEE;
+    padding-bottom: 200px;
+}
+.contact .card-contact{
+    padding-left: 500px;
+    padding-right: 500px;
+    display:grid;
+    gap: 50px;
+    grid-template-columns: repeat(2, 1fr);
+padding-bottom: 100px;
+}
+.card-contact div{
+    width: 300px;
+    height: auto;
+    font-size: 50px;
+    color: #650505;
+}
+.card-contact i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card-contact button{
+    background-color: #650505;
+    width: 100px;
+    height: 40px;
+    margin-left: 35%;
+    border-radius: 4px;
+    color: white;
+    font-weight: 900;
+    font-family: cursive;
+}
+ .footer {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 20px 40px;
+     background-color: #512020;
+     color: #eee;
+     flex-wrap: wrap;
+ }
+
+ .footer p {
+     margin: 0;
+     font-size: 14px;
+     width: 70%;
+ }
+
+ .footer a {
+     margin-left: 10px;
+     color: #eee;
+     font-size: 20px;
+ }
+
+ .footer a:hover {
+     color: #ff6b6b;
+ }
+ .footer span {
+     color: rgb(174, 98, 98);
+ }
+
+
+
+
+ */
+ /* Start Global Rules */
+ * {
+     -webkit-box-sizing: border-box;
+     -moz-box-sizing: border-box;
+     box-sizing: border-box;
+     padding: 0;
+     margin: 0;
+     font-family: "Work Sans", sans-serif;
+ }
+
+ /* Container Widths */
+ @media (min-width: 768px) {
+     .container {
+         width: 750px;
+     }
+ }
+
+ @media (min-width: 992px) {
+     .container {
+         width: 970px;
+     }
+ }
+
+ @media (min-width: 1200px) {
+     .container {
+         width: 1170px;
+     }
+ }
+
+ /* Navbar */
+ header {
+     width: 100%;
+     position: fixed;
+     z-index: 999;
+     background-color: white;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 10px 200px;
+ }
+
+ a {
+     text-decoration: none;
+ }
+
+ .logo {
+     color: #512020;
+     font-size: 1.8em;
+     font-weight: 700;
+     font-family: cursive;
+     text-transform: uppercase;
+ }
+
+ nav {
+     width: 50%;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+ }
+
+ nav a {
+     color: #290404;
+     font-weight: bold;
+ }
+
+ nav a:hover {
+     color: #650505;
+ }
+
+ /* Main Section */
+ .main {
+     background: url(../imgs/josep-pines-0QpAbH2i-Cs-unsplash.jpg) no-repeat;
+     background-size: cover;
+     background-position: center;
+     background-attachment: fixed;
+     width: 100%;
+     min-height: 100vh;
+     padding: 100px 200px;
+     display: flex;
+     flex-direction: column;
+     align-items: flex-start;
+     justify-content: center;
+ }
+
+ .main h2 {
+     color: white;
+     font-size: 20px;
+ }
+
+ .main h2 span {
+     display: inline-block;
+     margin: 20px 0;
+     color: #290404;
+     font-size: 50px;
+     font-family: cursive;
+ }
+
+ .main h5 {
+     color: white;
+     letter-spacing: 1px;
+     font-size: 20px;
+     font-weight: 700;
+     margin: 20px 0;
+ }
+
+ .main .main-btn {
+     background-color: #290404;
+     color: white;
+     padding: 10px 25px;
+     border: none;
+     border-radius: 5px;
+     display: inline-block;
+     cursor: pointer;
+     margin-bottom: 40px;
+     transition: background-color 0.3s, transform 0.3s;
+ }
+
+ .main .main-btn:hover {
+     background-color: #650505;
+     transform: scale(1.05);
+ }
+
+ .main .social-icon a {
+     color: #290404;
+     margin-right: 20px;
+     font-size: 1.5em;
+     transition: color 0.3s;
+ }
+
+ .main .social-icon a:hover {
+     color: #062701;
+ }
+
+ /* Services Section */
+ .cards {
+     margin: 100px auto;
+     text-align: center;
+ }
+
+ .title {
+     color: #650505;
+     font-weight: 800;
+     font-size: 30px;
+     font-family: cursive;
+     margin-bottom: 120px;
+     text-align: center;
+ }
+
+ .content {
+     margin: 0 auto;
+     max-width: 1200px;
+     padding: 0 20px;
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+     gap: 80px;
+ }
+
+ .content div {
+     background-color: #fff;
+     padding: 30px 20px;
+     text-align: center;
+     border-radius: 10px;
+     height: auto;
+     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+ }
+
+ .content div:hover {
+     transform: scale(1.2);
+     box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+ }
+
+ .content img {
+     max-width: 100px;
+     margin-bottom: 15px;
+     transition: transform 0.3s ease-in-out;
+ }
+
+ .content div:hover img {
+     transform: scale(1.1);
+ }
+
+ .content h2 {
+     color: #512020;
+     margin-bottom: 20px;
+ }
+
+ /* Skills */
+ .Skills {
+     margin: 100px 200px;
+     text-align: center;
+ }
+
+ /* Projects */
+ .projects {
+     padding: 50px 0 200px;
+     background-color: #EEE;
+ }
+
+ /* Contact */
+ .contact .card-contact {
+     max-width: 1000px;
+     margin: auto;
+     display: grid;
+     gap: 10px;
+     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+     padding: 0 20px 100px;
+ }
+
+ .card-contact div {
+ padding-right: 0;
+     font-size: 50px;
+     color: #650505;
+     text-align: center;
+ }
+
+ .card-contact i {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+ }
+
+ .card-contact button {
+     background-color: #650505;
+     width: 100px;
+     height: 40px;
+     margin: 0 auto;
+     border-radius: 4px;
+     color: white;
+     font-weight: 900;
+     font-family: cursive;
+     display: block;
+ }
+
+ /* Footer */
+ .footer {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 20px 40px;
+     background-color: #512020;
+     color: #eee;
+     flex-wrap: wrap;
+ }
+
+ .footer p {
+     margin: 0;
+     font-size: 14px;
+     width: 70%;
+ }
+
+ .footer>div {
+     display: flex;
+     justify-content: flex-end;
+     flex: 1;
+ }
+
+ .footer a {
+     margin-left: 10px;
+     color: #eee;
+     font-size: 20px;
+ }
+
+ .footer a:hover {
+     color: #ff6b6b;
+ }
+
+ .footer span {
+     color: rgb(174, 98, 98);
+ }
+
+ /* Responsive Adjustments */
+ @media (max-width: 767px) {
+     header {
+         padding: 10px 20px;
+         flex-direction: column;
+     }
+
+     nav {
+         flex-direction: column;
+         gap: 10px;
+         width: 100%;
+     }
+
+     .main {
+         padding: 100px 20px;
+     }
+
+     .Skills,
+     .projects {
+         margin: 50px 20px;
+     }
+
+     .footer {
+         flex-direction: column;
+         gap: 10px;
+         text-align: center;
+     }
+ }
